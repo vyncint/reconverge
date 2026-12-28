@@ -1477,10 +1477,11 @@ dependencies = [
 
 [[package]]
 name = "termlens"
-version = "0.11.11"
+version = "0.11.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8cd46a405d69f948fe50571e86ffa6d122c6c499b3a6ab01bcd0865f0461589b"
+checksum = "2fa32da40e189a4777afc0669d96d3afa8ecf37f0a33d062ea457542eb01d538"
 dependencies = [
+ "filedescriptor",
  "libc",
  "portable-pty",
  "thiserror 2.0.20",
